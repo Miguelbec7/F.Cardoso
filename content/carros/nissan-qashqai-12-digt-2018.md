@@ -3,7 +3,7 @@ marca: Nissan
 modelo: Qashqai
 versao: 1.2 DIG-T
 ano: 2018
-estado: disponivel
+estado: vendido
 vendidoEm: 2026-12-14
 destaque: true
 carroDaSemana: false
