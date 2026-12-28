@@ -4,6 +4,7 @@ modelo: Stonic
 versao: 1.0 T-GDi Drive
 ano: 2025
 estado: disponivel
+vendidoEm: 2026-12-28
 destaque: false
 carroDaSemana: false
 recemChegado: true
